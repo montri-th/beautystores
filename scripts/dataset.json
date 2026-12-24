@@ -1,0 +1,185 @@
+{
+ "registryId": "research.TH.beauty",
+ "datasetKey": "beautyStores",
+ "datasetName": "CityMETER Beauty Stores Thailand",
+ "nameTh": "ร้านเครื่องสำอางและความงาม",
+ "masterTitle": "CityMETER Beauty Stores Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_SHOPPING_CENTERS"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "brandColumns": [
+  "product_category"
+ ],
+ "provinceLinks": [
+  {
+   "id": "common_retail_venue_candidate_ids",
+   "status": "host_join_method",
+   "ok": [
+    "exact_publisher_host_name_candidate"
+   ]
+  }
+ ],
+ "listed": [
+  {
+   "count_role": [
+    "count_source_pos_candidate"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "count_role"
+ ],
+ "segments": [
+  {
+   "key": "drugstore",
+   "th": "ร้านสุขภาพและความงาม",
+   "short": "สุขภาพและความงาม",
+   "en": "Health and beauty stores",
+   "shortEn": "Health & beauty",
+   "when": [
+    {
+     "brand.product_category": [
+      "dermocosmetics_health_beauty_pharmacy_overlap",
+      "health & beauty / pharmacy overlap",
+      "health & beauty drugstore"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "multibrand",
+   "th": "ร้านความงามหลายแบรนด์",
+   "short": "หลายแบรนด์",
+   "en": "Multi-brand beauty stores",
+   "shortEn": "Multi-brand",
+   "when": [
+    {
+     "brand.product_category": [
+      "Beauty retail channel",
+      "Thai multi-brand / house-brand beauty retail",
+      "multi-brand / K-beauty specialist",
+      "multi-brand / house-brand beauty specialist",
+      "multi-brand SSUP beauty outlet",
+      "multi-brand beauty & lifestyle retail",
+      "multi-brand beauty & wellness specialist",
+      "multi-brand beauty specialist",
+      "multi-brand clean beauty specialist",
+      "multi-brand online + physical beauty specialist",
+      "multi-brand prestige beauty",
+      "regional multi-brand beauty / salon supply retail",
+      "regional multi-brand beauty / salon-supply retail"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "thai",
+   "th": "แบรนด์ความงามไทย",
+   "short": "แบรนด์ไทย",
+   "en": "Thai beauty brands",
+   "shortEn": "Thai brands",
+   "when": [
+    {
+     "brand.product_category": [
+      "Thai bath body / aroma / skincare",
+      "Thai bodycare & fragrance",
+      "Thai branded beauty / skincare",
+      "Thai branded colour cosmetics / skincare",
+      "Thai branded cosmetics / skincare",
+      "Thai skincare / beauty",
+      "Thai skincare; bodycare; aromatherapy",
+      "Thai skincare; bodycare; fragrance"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "prestige",
+   "th": "แบรนด์พรีเมียม",
+   "short": "พรีเมียม",
+   "en": "Prestige beauty brands",
+   "shortEn": "Prestige",
+   "when": [
+    {
+     "brand.product_category": [
+      "Japanese prestige makeup & skincare",
+      "Japanese prestige skincare & makeup",
+      "Korean prestige makeup & skincare",
+      "Korean prestige skincare",
+      "counselling_makeup_skincare",
+      "luxury_skincare",
+      "multibrand_prestige_outlet",
+      "niche_luxury_multibrand_beauty",
+      "prestige_beauty",
+      "prestige_makeup",
+      "prestige_makeup_skincare",
+      "prestige_or_niche_fragrance_makeup",
+      "prestige_skincare",
+      "prestige_skincare_body"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "th": "แบรนด์สกินแคร์ บอดี้แคร์ และน้ำหอมอื่น",
+   "short": "แบรนด์อื่น",
+   "en": "Other skincare, bodycare and fragrance brands",
+   "shortEn": "Other brands",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "publisher_pin_unverified",
+   "publisher_point_unverified"
+  ],
+  "host": [
+   "host_place_point",
+   "publisher_host_marker_not_shopfront"
+  ],
+  "noneRole": [
+   "none",
+   "not_available_or_quarantined"
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "common_retail_venue_ids",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "linked_primary_located_in_evidence",
+    "source_qualified_named_host_identity",
+    "accepted_identity_and_located_in"
+   ]
+  },
+  {
+   "id": "citymeter_shopping_center_id",
+   "status": "common_retail_venue_link_status",
+   "ok": [
+    "linked_primary_located_in_evidence",
+    "source_qualified_named_host_identity",
+    "accepted_identity_and_located_in"
+   ]
+  }
+ ],
+ "personLabel": "ร้านความงาม (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a beauty point of sale a brand's own source lists — a shop or a department-store counter — not a field-verified shopfront",
+ "countRuleTh": "นับหนึ่งรายการต่อจุดขายความงามที่แหล่งของแบรนด์ระบุ ทั้งร้านและเคาน์เตอร์ในห้าง ที่ระบุจังหวัดได้ ไม่รวมรายการซ้ำและรายการที่ทะเบียนวิจัยพักไว้",
+ "countRuleEn": "One count per beauty point of sale a brand's own source lists — shops and department-store counters — with a province; duplicates and listings the research register holds are not counted.",
+ "limitations": [
+  "Listings are source observations (brands' own store locators and branch lists), not field-verified operating beauty stores.",
+  "Coverage is what the research collected, not a census of every one of the beauty stores in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}
