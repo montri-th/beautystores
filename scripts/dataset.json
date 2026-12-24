@@ -26,6 +26,7 @@
   }
  ],
  "parent": "canonical_outlet_id",
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "count_role": [
@@ -141,6 +142,9 @@
    "publisher_pin_unverified",
    "publisher_point_unverified"
   ],
+  "thirdParty": [
+   "salehere.co.th"
+  ],
   "host": [
    "host_place_point",
    "publisher_host_marker_not_shopfront"
@@ -172,7 +176,8 @@
    "ok": [
     "linked_primary_located_in_evidence",
     "source_qualified_named_host_identity",
-    "accepted_identity_and_located_in"
+    "accepted_identity_and_located_in",
+    "candidate_confirmed_by_citymeter_review"
    ]
   },
   {
