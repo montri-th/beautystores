@@ -1,7 +1,7 @@
 {
   "name": "Beauty Stores · CityMETER",
   "short_name": "Beauty Stores",
-  "description": "ถ้าจะเปิดร้านความงามที่นี่ จะอยู่ข้างใคร — แผนที่ 3 มิติของร้านความงามทั่วไทย",
+  "description": "ถ้าจะเปิดร้านความงามที่นี่ จะอยู่ข้างใคร — แผนที่ 3 มิติของรายการร้านความงามในทะเบียนวิจัย CityMETER",
   "lang": "th",
   "start_url": "./",
   "scope": "./",
