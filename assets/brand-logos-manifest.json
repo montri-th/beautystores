@@ -8,14 +8,14 @@
   "scope": "Identify brands on pins, lists and details of this demo.",
   "rightsStatement": "Brand marks remain the property of their owners. Collecting a file and showing it to identify a brand in this demo is not a trademark licence and implies no endorsement."
  },
- "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, cropped, recoloured or traced; WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 100 on LDS surface-soft stone #E5E9E6, 24 on white #FFFFFF, 14 on dark #182327.",
- "renditionRule": "r3-side160-svg30000-q90-ceil12000",
- "masterExportSha256": "09700436b8291a57ce1b7f7ce99ce65231b65b219b4bbcd59289b6b043555b89",
+ "rule": "Each mark is a rendition of the file the research register records for the brand (SHA-256 checked): scaled down uniformly to at most 160 px on its longer side, never enlarged, recoloured or traced, and shown without the wide blank margin some files keep round a small mark (27 files; the box shown is in the manifest, no pixel of a mark is cut); WebP or PNG, whichever is smaller; an SVG of at most 30,000 bytes is carried as it is. Backing plates: 100 on LDS surface-soft stone #E5E9E6, 24 on white #FFFFFF, 14 on dark #182327.",
+ "renditionRule": "r5-side160-svg30000-q90-ceil12000",
+ "masterExportSha256": "07a7a9c75d04820db86b3f904503b73246253898fa32cbcfd7614977681a61b8",
  "outputs": [
   {
    "path": "assets/brand-logos.svg",
-   "sha256": "42b3ddf3c757002c6dbf0f3795c9772d0581f7f7c30b2363e20d080824d6005d",
-   "bytes": 792734,
+   "sha256": "5bef4f5a766097fb32a2e0c95c76304e0f740af5341b3f5afe3163b2bf849644",
+   "bytes": 816106,
    "symbols": 138
   }
  ],
@@ -73,13 +73,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 368,
    "originalHeight": 368,
-   "renditionSHA256": "00b6392d5ae8ac3452252d772405f9f7877059b2b19960cb94c6e6aa0d5aba34",
-   "renditionBytes": 2642,
+   "renditionSHA256": "bdbb67aa4acc0ba939366595851518ec766f77c645f13d26ec6deb243c7e9bc8",
+   "renditionBytes": 3462,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 99,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    35,
+    94,
+    330,
+    277
+   ],
    "symbols": [
     {
      "id": "logo-0111882bb855800c-w",
@@ -325,13 +331,19 @@
    "originalMime": "image/png",
    "originalWidth": 288,
    "originalHeight": 178,
-   "renditionSHA256": "e1d9f85241a02d7a1efafe64f50e7302c4adb9e4f123077bee23e201dc855604",
-   "renditionBytes": 1370,
+   "renditionSHA256": "54e41b9c543947257287b5a8defa64416411aa16a4446c735b2eee94db81051d",
+   "renditionBytes": 538,
    "renditionMime": "image/webp",
-   "renditionWidth": 160,
-   "renditionHeight": 99,
-   "rendition": "scaled",
+   "renditionWidth": 137,
+   "renditionHeight": 39,
+   "rendition": "reencoded",
    "encoding": "lossless",
+   "shownBox": [
+    76,
+    70,
+    213,
+    109
+   ],
    "symbols": [
     {
      "id": "logo-0d7bda1235aaf8fb-s",
@@ -577,13 +589,19 @@
    "originalMime": "image/png",
    "originalWidth": 360,
    "originalHeight": 70,
-   "renditionSHA256": "bb898f78b7bec6f3935efd610f034ce68eb76f265a2723596e732da95d4469e9",
-   "renditionBytes": 948,
+   "renditionSHA256": "76ceba1a10bad41ef228bb17b9afced4a0372797f495be4b5c207d7983d51e47",
+   "renditionBytes": 1570,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 31,
+   "renditionHeight": 32,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    68,
+    12,
+    291,
+    57
+   ],
    "symbols": [
     {
      "id": "logo-1bff2f396badcd84-s",
@@ -633,13 +651,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 720,
-   "renditionSHA256": "b42bdda803b4f94cd97237d9b9b8c031752f6b783e131ebe0ed43da414fbf947",
-   "renditionBytes": 1792,
+   "renditionSHA256": "db37252dbdec8b8425dd3bf94946e88a9bdd2b7d08d5307686dc676a1d5c9866",
+   "renditionBytes": 2122,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 52,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    65,
+    264,
+    656,
+    455
+   ],
    "symbols": [
     {
      "id": "logo-2183c5997f2eff8e-w",
@@ -829,13 +853,19 @@
    "originalMime": "image/png",
    "originalWidth": 592,
    "originalHeight": 200,
-   "renditionSHA256": "fd5c490a54716448ba0ced851963c3a38fae442c2580ed74f4b75959f612f952",
-   "renditionBytes": 578,
+   "renditionSHA256": "3c4553ac251e59f419014e56c260beb55c8b9f9bba5c9913f47520e201431bcf",
+   "renditionBytes": 2744,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 54,
+   "renditionHeight": 116,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    216,
+    47,
+    378,
+    164
+   ],
    "symbols": [
     {
      "id": "logo-2913d4092a608d28-w",
@@ -913,13 +943,19 @@
    "originalMime": "image/png",
    "originalWidth": 720,
    "originalHeight": 140,
-   "renditionSHA256": "c9e52b3becdc0006f77d0c7de9382a2e8b13fe88e3cc7d1d2f87a14c365a32c1",
-   "renditionBytes": 934,
+   "renditionSHA256": "64e59639229be651032cf7d390127a3eb0e855fb452f714583005050780b87dc",
+   "renditionBytes": 2542,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 31,
+   "renditionHeight": 58,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    209,
+    1,
+    511,
+    111
+   ],
    "symbols": [
     {
      "id": "logo-2f0133c89124cb8c-s",
@@ -969,13 +1005,19 @@
    "originalMime": "image/png",
    "originalWidth": 720,
    "originalHeight": 140,
-   "renditionSHA256": "0f7a5572777a1152eb36ad22465764a5882af40cc3e12b9d2b0276ca68d3c42a",
-   "renditionBytes": 536,
+   "renditionSHA256": "435ea17a767638d4a6b4bb5fb5489b6acbefb0269e44e556f1b0a563c575fe90",
+   "renditionBytes": 1006,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 31,
+   "renditionHeight": 30,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    173,
+    45,
+    545,
+    115
+   ],
    "symbols": [
     {
      "id": "logo-307a2166fa03922f-s",
@@ -1084,10 +1126,16 @@
    "renditionSHA256": "37fc4927504366173da01e0a4d30a46e51ceda0479f4ba7ecea800b83c075b94",
    "renditionBytes": 1796,
    "renditionMime": "image/svg+xml",
-   "renditionWidth": 125.0,
-   "renditionHeight": 17.0,
+   "renditionWidth": 21.41,
+   "renditionHeight": 4.37,
    "rendition": "original",
    "encoding": "original",
+   "shownBox": [
+    61.56,
+    7.66,
+    82.97,
+    12.03
+   ],
    "symbols": [
     {
      "id": "logo-37fc492750436617-s",
@@ -1137,13 +1185,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 1440,
    "originalHeight": 280,
-   "renditionSHA256": "b0c61515136b7e7e13f3f6f8c4ab5308561df4ca7c8edc748be23cc4d24ad461",
-   "renditionBytes": 942,
+   "renditionSHA256": "2409b777a80a4ec207f83cd4177e8c81e1751e37669ed6c3ebafc6c1ca68905b",
+   "renditionBytes": 1674,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 31,
+   "renditionHeight": 36,
    "rendition": "scaled",
-   "encoding": "lossless",
+   "encoding": "lossy-q90",
+   "shownBox": [
+    310,
+    46,
+    1130,
+    233
+   ],
    "symbols": [
     {
      "id": "logo-38807545e7f6450c-w",
@@ -1165,13 +1219,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 720,
    "originalHeight": 140,
-   "renditionSHA256": "d47d15f9ba5fe2842cb8ca53cfb2338477c064fd98c7816e097a8799a5ac51f7",
-   "renditionBytes": 962,
+   "renditionSHA256": "6d48adcd992d55ba0aef784800576cefc7cf6bc5dd9d7d4ae6eff16bc2def857",
+   "renditionBytes": 2862,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 31,
+   "renditionHeight": 72,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    189,
+    0,
+    502,
+    140
+   ],
    "symbols": [
     {
      "id": "logo-38fbeb011e88d4ed-w",
@@ -1193,13 +1253,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 180,
    "originalHeight": 180,
-   "renditionSHA256": "369b55e1d6be3044e65c28dadea208ba630e29d59a77eb68ceb003230127ffab",
-   "renditionBytes": 2728,
+   "renditionSHA256": "21aace598ca4aedee07b4e6829bfd43d056ef539a00bb8ef618b93046b9852f1",
+   "renditionBytes": 2822,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 71,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    0,
+    50,
+    180,
+    130
+   ],
    "symbols": [
     {
      "id": "logo-396afff29ba3f172-w",
@@ -1249,13 +1315,19 @@
    "originalMime": "image/webp",
    "originalWidth": 180,
    "originalHeight": 180,
-   "renditionSHA256": "ec732b3e43bc5a8e1730eb03b6c0d9903e0e9306e72529e8bd949426df1cd15a",
-   "renditionBytes": 2208,
+   "renditionSHA256": "78eff6fd8720881d04f3b08fcc9803155734d545bde4da7e48ac87dd5fd3b7a7",
+   "renditionBytes": 2386,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 43,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    3,
+    67,
+    176,
+    114
+   ],
    "symbols": [
     {
      "id": "logo-3b35bf234dd4ffd1-w",
@@ -1501,13 +1573,19 @@
    "originalMime": "image/png",
    "originalWidth": 288,
    "originalHeight": 178,
-   "renditionSHA256": "c9903c3b631451a21d53457cd079160503ff0f9eb71b9ce5d8c661d845b9ef09",
-   "renditionBytes": 2496,
+   "renditionSHA256": "d9e344f2bc91661543e5ac697ca87988ace15504dfcaa454a7fc90ef6fe44027",
+   "renditionBytes": 3330,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 99,
+   "renditionHeight": 33,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    41,
+    68,
+    247,
+    110
+   ],
    "symbols": [
     {
      "id": "logo-4e1b4551590c8595-s",
@@ -1672,10 +1750,16 @@
    "renditionSHA256": "580ffe65a82e5b81489c61748f58196658eb6fa8847a63bf881676464e1b4156",
    "renditionBytes": 12603,
    "renditionMime": "image/svg+xml",
-   "renditionWidth": 305.0,
+   "renditionWidth": 176.52,
    "renditionHeight": 88.0,
    "rendition": "original",
    "encoding": "original",
+   "shownBox": [
+    64.81,
+    0.0,
+    241.33,
+    88.0
+   ],
    "symbols": [
     {
      "id": "logo-580ffe65a82e5b81-s",
@@ -1893,13 +1977,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 150,
    "originalHeight": 150,
-   "renditionSHA256": "764184bf9109e8b453d9fe3466ab9f83e1438c97f513edfcd22fac711288b669",
-   "renditionBytes": 1482,
+   "renditionSHA256": "fe6413bb8ff6d0e7537d28c8c5e063b92fd7d60c8d127e1e992d8c3fa89f90c9",
+   "renditionBytes": 1622,
    "renditionMime": "image/webp",
-   "renditionWidth": 150,
-   "renditionHeight": 150,
+   "renditionWidth": 129,
+   "renditionHeight": 34,
    "rendition": "reencoded",
    "encoding": "lossy-q90",
+   "shownBox": [
+    10,
+    58,
+    139,
+    92
+   ],
    "symbols": [
     {
      "id": "logo-6a000a330b0f75d3-w",
@@ -2117,13 +2207,19 @@
    "originalMime": "image/png",
    "originalWidth": 288,
    "originalHeight": 178,
-   "renditionSHA256": "2e01904b1763cc1b1ced7900650156a3f0f3178903010b67a205798c87930ad9",
-   "renditionBytes": 1354,
+   "renditionSHA256": "034557158d67b8f3a5018af16c14b1bdf71734760f4976aa10529ef5b3f2ef81",
+   "renditionBytes": 1032,
    "renditionMime": "image/webp",
-   "renditionWidth": 160,
-   "renditionHeight": 99,
-   "rendition": "scaled",
+   "renditionWidth": 157,
+   "renditionHeight": 38,
+   "rendition": "reencoded",
    "encoding": "lossless",
+   "shownBox": [
+    65,
+    71,
+    222,
+    109
+   ],
    "symbols": [
     {
      "id": "logo-794f537f44f1b241-s",
@@ -2481,13 +2577,19 @@
    "originalMime": "image/webp",
    "originalWidth": 1200,
    "originalHeight": 1200,
-   "renditionSHA256": "7796dc1faf00c010d2361b7ab868cd0434e32f092d74aac1836bd8dde286b188",
-   "renditionBytes": 2748,
+   "renditionSHA256": "4f4ba1ca9d442667dd838b05ec51c9e0eb2bd2de0acc290ba59893026d7dba1d",
+   "renditionBytes": 3020,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 98,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    63,
+    270,
+    1137,
+    931
+   ],
    "symbols": [
     {
      "id": "logo-98b6e21e2a48d96e-w",
@@ -2537,13 +2639,19 @@
    "originalMime": "image/png",
    "originalWidth": 288,
    "originalHeight": 178,
-   "renditionSHA256": "1835c7b728268e25155fcdb238dc47c1cace5af5519796bba5ce1451f5e0a9e9",
-   "renditionBytes": 1024,
+   "renditionSHA256": "248485e855f28733173c8039d4177afa7250e1459491eaea17e1d9bf87f3093b",
+   "renditionBytes": 718,
    "renditionMime": "image/webp",
-   "renditionWidth": 160,
-   "renditionHeight": 99,
-   "rendition": "scaled",
+   "renditionWidth": 135,
+   "renditionHeight": 34,
+   "rendition": "reencoded",
    "encoding": "lossless",
+   "shownBox": [
+    77,
+    72,
+    212,
+    106
+   ],
    "symbols": [
     {
      "id": "logo-99944ee2fa631c37-s",
@@ -2565,13 +2673,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 400,
    "originalHeight": 400,
-   "renditionSHA256": "415bb39a01396113e7c9e0503d1848e38a07c08c5fd743614378be2edcea5e25",
-   "renditionBytes": 2214,
+   "renditionSHA256": "18d4412140c700e959dcbae5d20f5f04fd59a620a26728556346fc93691e37c1",
+   "renditionBytes": 3836,
    "renditionMime": "image/webp",
-   "renditionWidth": 160,
+   "renditionWidth": 148,
    "renditionHeight": 160,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    87,
+    78,
+    313,
+    322
+   ],
    "symbols": [
     {
      "id": "logo-9ac7b48b0d8d6a53-d",
@@ -2649,13 +2763,19 @@
    "originalMime": "image/png",
    "originalWidth": 592,
    "originalHeight": 200,
-   "renditionSHA256": "eb36ce37b0390c1b0aabedff9877767add24d54cf0c11655aedeaa04dd982019",
-   "renditionBytes": 1220,
+   "renditionSHA256": "17e8878285f240a4f4b7931e1a40ae6e22db60f7fa806b059e6e601a6ce010dd",
+   "renditionBytes": 3610,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 54,
+   "renditionHeight": 76,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    175,
+    41,
+    420,
+    158
+   ],
    "symbols": [
     {
      "id": "logo-a6fc5308a997a87b-w",
@@ -2789,13 +2909,19 @@
    "originalMime": "image/jpeg",
    "originalWidth": 500,
    "originalHeight": 500,
-   "renditionSHA256": "c3e5af7dd3017615437daf9f6cdf3e195595026452ab3a87b824e9171693de2f",
-   "renditionBytes": 1248,
+   "renditionSHA256": "c28eae9e187e0dcba7e1aa5431d840a611ebd3c5d133e5c2a2265bd7804a5072",
+   "renditionBytes": 1264,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 33,
    "rendition": "scaled",
    "encoding": "lossy-q90",
+   "shownBox": [
+    12,
+    207,
+    489,
+    304
+   ],
    "symbols": [
     {
      "id": "logo-b1dd741dd3aec01b-w",
@@ -2929,13 +3055,19 @@
    "originalMime": "image/png",
    "originalWidth": 300,
    "originalHeight": 300,
-   "renditionSHA256": "e679a119789188053dcbe4b69fe39f85dd1a17e1cba84a8f87c4eef321d13f4e",
-   "renditionBytes": 1510,
+   "renditionSHA256": "01ed8d38c0b0fb9e7d63e3478bc53f047a2af4897879165e1c63457723fa8089",
+   "renditionBytes": 1468,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 45,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    0,
+    108,
+    300,
+    193
+   ],
    "symbols": [
     {
      "id": "logo-c50c07329c90cd2d-s",
@@ -3013,13 +3145,19 @@
    "originalMime": "image/png",
    "originalWidth": 288,
    "originalHeight": 178,
-   "renditionSHA256": "0e2fa901a7e250cf5ceb06bdc57bc72ef4d01651263a0e4d3bbc22314a967515",
-   "renditionBytes": 1952,
+   "renditionSHA256": "1b002bb67c8ba508da68c9709fde52206bcf7f9db533e1dd06e38e68c4ddceed",
+   "renditionBytes": 3936,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 99,
+   "renditionHeight": 44,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    60,
+    66,
+    229,
+    113
+   ],
    "symbols": [
     {
      "id": "logo-c71d5d47c2bb104d-s",
@@ -3209,13 +3347,19 @@
    "originalMime": "image/png",
    "originalWidth": 400,
    "originalHeight": 400,
-   "renditionSHA256": "d0cca34a711d3c5e79667e74ba533ac05347725308069bf2fbd5a51c8e1cbdd0",
-   "renditionBytes": 4302,
+   "renditionSHA256": "b6d55edfd264082b3e59b91af750871692f6e136cee9153c737a8ec031b26d9d",
+   "renditionBytes": 4292,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 160,
+   "renditionHeight": 74,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    0,
+    107,
+    400,
+    293
+   ],
    "symbols": [
     {
      "id": "logo-d26c4ee83edeced0-s",
@@ -3349,13 +3493,19 @@
    "originalMime": "image/png",
    "originalWidth": 720,
    "originalHeight": 140,
-   "renditionSHA256": "f12a8a82c69e5421f6939b977c932023203562ca8ddfb1dbcb5a0368c0fcd204",
-   "renditionBytes": 764,
+   "renditionSHA256": "1ba70b7fdd82a8ed0257ec37792be91d016193e3dcf4c99cb887168b8d85e343",
+   "renditionBytes": 2144,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 31,
+   "renditionHeight": 45,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    208,
+    30,
+    509,
+    114
+   ],
    "symbols": [
     {
      "id": "logo-dbc37b81561b9b90-s",
@@ -3377,13 +3527,19 @@
    "originalMime": "image/png",
    "originalWidth": 720,
    "originalHeight": 140,
-   "renditionSHA256": "9849e5933d1c44c93e3db725c3b6af460d58eb50916afd7f95f8e9460f2ebeb8",
-   "renditionBytes": 934,
+   "renditionSHA256": "5fe30bf3509cb26ee5c036eb212028195cf1c42d1e7784a5ed06ae365740e328",
+   "renditionBytes": 2404,
    "renditionMime": "image/webp",
    "renditionWidth": 160,
-   "renditionHeight": 31,
+   "renditionHeight": 44,
    "rendition": "scaled",
    "encoding": "lossless",
+   "shownBox": [
+    186,
+    30,
+    532,
+    126
+   ],
    "symbols": [
     {
      "id": "logo-dc99422beab3299f-s",
@@ -3716,10 +3872,16 @@
    "renditionSHA256": "f0a2d4fe4b6559b16e4a945b1699ced9f153aa73f4da7deea4a8d115f1b9355f",
    "renditionBytes": 9498,
    "renditionMime": "image/svg+xml",
-   "renditionWidth": 305.0,
-   "renditionHeight": 88.0,
+   "renditionWidth": 83.88,
+   "renditionHeight": 67.86,
    "rendition": "original",
    "encoding": "original",
+   "shownBox": [
+    110.94,
+    11.06,
+    194.82,
+    78.92
+   ],
    "symbols": [
     {
      "id": "logo-f0a2d4fe4b6559b1-s",
