@@ -1,4 +1,6 @@
-# Verification record — release 0.3.5 (2026-12-25)
+# Verification record — release 0.3.6 (2026-12-25)
+
+**Release 0.3.6 (2026-12-26, cache tag `20261225-r9`):** citymeter-shell 0.10.0: 196 more listings are tied to the centre their own branch name names: 1,828 of 4,876 listings stand in a centre; 42 of them, whose source gives a point more than 1 km from that centre, now stand at the centre's own point; the research register was read again on 26 December 2026; no listing was added or removed. The whole test suite passes on this release. The data files were built again from the register read on 26 December 2026; everything below was recorded for the releases before unless it says otherwise.
 
 **Release 0.3.5 (2026-12-26, cache tag `20261225-r8`):** citymeter-shell 0.10.0: Open any province, district, subdistrict, shopping centre, neighbourhood or shop and read its market in one section: who is there, the price level, how many shops of the same kind there are, the hours likely to be busy, and how many people it gains or loses by 2030, with the opportunities, obstacles and risks; a flat first map uses the room beside the key, so the area is drawn larger; when a source is waiting for its next round the page says so under its sources, with the date its data reaches; when the main source of an answer is two rounds late, the page keeps the figures and stops giving the answer and the ranking; the last Thai words of the English page are in English. The whole test suite passes on this release. The data files are those of release 0.3.4; everything below was recorded for that release unless it says otherwise.
 
@@ -14,7 +16,7 @@
 
 - `npm test`: 214 pass, 0 fail (run 2026-12-25 on the generated repository).
 - `check-new-demo.mjs` of the demo hub: every check passes (files, shell, discovery, languages, versions, identity, trend, trend-files, hygiene, campus, budget). It was run from a copy of the hub whose starter names citymeter-shell 0.8.0, beside a demo that carries that shell: the hub's own starter names 0.7.8 until the shell is released to the family, and its `shell` check stops on this release until then.
-- Data: the page's default view holds every listing of the export (4,876); 3,240 of them pass the sheet's count rule. The sheet was read on 2026-12-25; the export's SHA-256 is `07a7a9c75d04820db86b3f904503b73246253898fa32cbcfd7614977681a61b8`.
+- Data: the page's default view holds every listing of the export (4,876); 3,240 of them pass the sheet's count rule. The sheet was read on 2026-12-26; the export's SHA-256 is `2aac90e996de9068231695a1462ba51804ee0ad6f65465aef310ca71fcbe1265`.
 - Brand marks: 138 of 139 brands; every file used has the SHA-256 the research register records for that brand id, and the bytes in the sprite have the SHA-256 the manifest records.
 - Contact data: no published file carries a telephone number, an e-mail address or a LINE account, read percent-decoded too; 33 source links are withheld for that reason.
 
