@@ -1,0 +1,284 @@
+{
+ "schema": "citymeter-brand-groups/1",
+ "asOf": "2026-12-30",
+ "source": {
+  "th": "ชีตวิจัยบริษัทแม่ของแบรนด์ ทีมวิจัย Landometer อ่าน 30 ธ.ค. 2569 แต่ละแบรนด์มีหน้าอ้างอิงที่ผู้อ่านคนที่สองเปิดแล้วพบข้อความนั้น",
+  "en": "Research sheet of brands’ parent companies, Landometer research team, read 30 Dec 2026; each brand has a page where a second reader found it said"
+ },
+ "brands": 39,
+ "groups": {
+  "BEB-05d7d1b632765af28d": {
+   "group": "Kao",
+   "th": "คาโอ",
+   "basis": "annual report",
+   "source": "Kanebo Thailand",
+   "url": "https://shop.kanebo.co.th/policies/privacy-policy"
+  },
+  "BEB-07e8896d901f58458a": {
+   "group": "L’Occitane Group",
+   "th": "ล็อกซิทาน กรุ๊ป",
+   "basis": "other page",
+   "source": "group.loccitane.com",
+   "url": "https://group.loccitane.com/group/our-brands"
+  },
+  "BEB-09196d0d5eab56ce97": {
+   "group": "SSUP Group",
+   "th": "เอสเอสยูพี กรุ๊ป",
+   "basis": "official page",
+   "source": "ไทยรัฐ",
+   "url": "https://www.thairath.co.th/news/local/2942878"
+  },
+  "BEB-0b20459cc11f5d2e89": {
+   "group": "L’Oréal Groupe",
+   "th": "ลอรีอัล",
+   "basis": "official page",
+   "source": "European Association for Business and Commerce Thailand",
+   "url": "https://www.eabc-thailand.org/member/208/"
+  },
+  "BEB-236cdaff74665c568d": {
+   "group": "Valiram",
+   "th": "วาลิรัม",
+   "basis": "other page",
+   "source": "valiram.com",
+   "url": "https://valiram.com/store-details/bath-body-works-central-world-bangkok/"
+  },
+  "BEB-25417784c9db5c15b9": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "official page",
+   "source": "Central Marketing Group บน LinkedIn",
+   "url": "https://www.linkedin.com/posts/central-marketing-group-cmg-_central-marketing-group-cmg-a-subsidiary-activity-7044141833290964993-lfP5"
+  },
+  "BEB-327aa48bea055b8bb2": {
+   "group": "SSUP Group",
+   "th": "เอสเอสยูพี กรุ๊ป",
+   "basis": "official page",
+   "source": "SSUP",
+   "url": "https://ssup.co.th/brands/cos-marche/"
+  },
+  "BEB-3f2d33f90b0a554fb3": {
+   "group": "Kao",
+   "th": "คาโอ",
+   "basis": "other page",
+   "source": "kao.com",
+   "url": "https://www.kao.com/global/en/brands/?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  "BEB-4d2df430006b5f26a2": {
+   "group": "Amorepacific",
+   "th": "อมอร์แปซิฟิค",
+   "basis": "official page",
+   "source": "Laneige Thailand",
+   "url": "https://th.laneige.com/pages/privacy-policy"
+  },
+  "BEB-53663a27af045447a2": {
+   "group": "The Estée Lauder Companies",
+   "th": "เอสเต ลอเดอร์ คอมพานีส์",
+   "basis": "official page",
+   "source": "DKSH – Expand magazine",
+   "url": "https://www.dksh.com/sites/dksh_com/downloads/1412862637833/download_publication_expand7_201411_pdf_en.pdf#page=28"
+  },
+  "BEB-575aaaa36ea155618e": {
+   "group": "SSUP Group",
+   "th": "เอสเอสยูพี กรุ๊ป",
+   "basis": "official page",
+   "source": "SSUP",
+   "url": "https://ssup.co.th/brands/lalil/"
+  },
+  "BEB-7e308ab6d0ef500c91": {
+   "group": "Puig",
+   "th": "พูอิก",
+   "basis": "annual report",
+   "source": "Puig Annual Report",
+   "url": "https://uploads.puig.com/uploads/5_PUIG_Consol_Non_Financial_Info_St_and_Sustainability_Info_2024_ENG_9efe1368f3.pdf#page=26"
+  },
+  "BEB-83e409fe4ce05e0381": {
+   "group": "Shiseido Group",
+   "th": "ชิเซโด้",
+   "basis": "official page",
+   "source": "NARS Thailand",
+   "url": "https://www.nars.co.th/en/terms.html"
+  },
+  "BEB-887fd76515a5588eac": {
+   "group": "Hermès International",
+   "th": "แอร์เมส อินเตอร์เนชั่นแนล",
+   "basis": "other page",
+   "source": "assets-finance.hermes.com",
+   "url": "https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2020-06/hermes_20200205_beaute_en.pdf#page=1"
+  },
+  "BEB-95f2ff6dd356524cb1": {
+   "group": "Amorepacific",
+   "th": "อมอร์แปซิฟิค",
+   "basis": "official page",
+   "source": "Sulwhasoo Thailand",
+   "url": "https://th.sulwhasoo.com/en/pages/contact"
+  },
+  "BEB-a8cc1caffdfa562b9b": {
+   "group": "L’Oréal Groupe",
+   "th": "ลอรีอัล",
+   "basis": "official page",
+   "source": "Armani Beauty Thailand",
+   "url": "https://www.armanibeautyth.com/privacy-and-security"
+  },
+  "BEB-b497a9fbc38554e8b3": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "other page",
+   "source": "linkedin.com",
+   "url": "https://www.linkedin.com/posts/central-marketing-group-cmg-_central-marketing-group-cmg-a-subsidiary-activity-7090160892557873152-p6HV"
+  },
+  "BEB-ba964bc6c07a570b9e": {
+   "group": "Union Medical",
+   "th": "ยูเนี่ยน เมดิคอล",
+   "basis": "official page",
+   "source": "LS Retail",
+   "url": "https://www.lsretail.com/customers/all-about-you"
+  },
+  "BEB-be4d176573975e3ba9": {
+   "group": "Valiram",
+   "th": "วาลิรัม",
+   "basis": "official page",
+   "source": "Victoria's Secret Thailand",
+   "url": "https://www.victoriassecretbeauty.co.th/th/privacy-policy.html"
+  },
+  "BEB-c3d56f15ad9359ecbd": {
+   "group": "SSUP Group",
+   "th": "เอสเอสยูพี กรุ๊ป",
+   "basis": "other page",
+   "source": "ssup.co.th",
+   "url": "https://ssup.co.th/brands/"
+  },
+  "BEB-c6ba92b48daa55a6b9": {
+   "group": "Procter & Gamble",
+   "th": "พรอคเตอร์ แอนด์ แกมเบิล",
+   "basis": "news",
+   "source": "The Nation",
+   "url": "https://www.nationthailand.com/life/30314628"
+  },
+  "BEB-e11bec8b7b8f5c1bb0": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "official page",
+   "source": "ฐานเศรษฐกิจ",
+   "url": "https://www.thansettakij.com/business/451669"
+  },
+  "BEB-e34d90ff00d452f7a1": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "other page",
+   "source": "centralgroup.com",
+   "url": "https://www.centralgroup.com/th/newsroom/corporate-news/522/cmg-%E0%B9%83%E0%B8%99%E0%B9%80%E0%B8%84%E0%B8%A3%E0%B8%B7%E0%B8%AD%E0%B9%80%E0%B8%8B%E0%B9%87%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%B1%E0%B8%A5-%E0%B8%A3%E0%B8%B5%E0%B9%80%E0%B8%97%E0%B8%A5-%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%97%E0%B8%A3%E0%B8%99%E0%B8%94%E0%B9%8C-k-beauty-%E0%B8%94%E0%B8%B6%E0%B8%87%E0%B9%81%E0%B8%9A%E0%B8%A3%E0%B8%99%E0%B8%94%E0%B9%8C-jung-saem-mool-%E0%B9%80%E0%B8%AA%E0%B8%A3%E0%B8%B4%E0%B8%A1%E0%B8%97%E0%B8%B1%E0%B8%9E%E0%B8%9E%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%9A%E0%B8%B4%E0%B8%A7%E0%B8%95%E0%B8%B5%E0%B9%89-%E0%B8%9B%E0%B8%A5%E0%B8%B7%E0%B9%89%E0%B8%A1%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%B4%E0%B8%97%E0%B8%98%E0%B8%B4%E0%B9%8C%E0%B8%99%E0%B8%B3%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B8%88%E0%B8%B1%E0%B8%94%E0%B8%88%E0%B8%B3%E0%B8%AB%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B9%83%E0%B8%99%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%81%E0%B8%95%E0%B9%88%E0%B9%80%E0%B8%9E%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%9C%E0%B8%B9%E0%B9%89%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B8%A7"
+  },
+  "BEB-f0b2f92bfa4f58779d": {
+   "group": "Shiseido Group",
+   "th": "ชิเซโด้",
+   "basis": "other page",
+   "source": "corp.shiseido.com",
+   "url": "https://corp.shiseido.com/en/brands/"
+  },
+  "BEB-f6f2a95eb4eb5f8bb4": {
+   "group": "Amorepacific",
+   "th": "อมอร์แปซิฟิค",
+   "basis": "other page",
+   "source": "apgroup.com",
+   "url": "https://www.apgroup.com/int/en/brands/innisfree.html"
+  },
+  "BEB-fa8de4b4ab775a9aa2": {
+   "group": "Tanachira Group",
+   "th": "ธนจิรา",
+   "basis": "official page",
+   "source": "Tanachira / SET",
+   "url": "https://weblink.set.or.th/dat/news/202611/1847NWS051120261935551920T.pdf#page=1"
+  },
+  "BEB-fcaf979c7cd1554193": {
+   "group": "LVMH",
+   "th": "แอลวีเอ็มเอช",
+   "basis": "other page",
+   "source": "lvmh.com",
+   "url": "https://www.lvmh.com/our-maisons/selective-retailing/sephora"
+  },
+  "BR-350c0e1b4af4": {
+   "group": "Beiersdorf",
+   "th": "ไบเออร์สด๊อรฟ",
+   "basis": "official page",
+   "source": "Beiersdorf",
+   "url": "https://www.beiersdorf.com/brands/la-prairie"
+  },
+  "BR-37e5e6273f12": {
+   "group": "Shiseido Group",
+   "th": "ชิเซโด้",
+   "basis": "official page",
+   "source": "HiSoParty",
+   "url": "https://www.hisopartyofficial.com/content/exclusive-launch-of-cle-de-peau-beaute-key-radiance-care"
+  },
+  "BR-3b296edfdae6": {
+   "group": "Shiseido Group",
+   "th": "ชิเซโด้",
+   "basis": "official page",
+   "source": "Shiseido Thailand",
+   "url": "https://www.shiseido.co.th/th/terms-of-use.html"
+  },
+  "BR-67b7f222d30c": {
+   "group": "Rohto Pharmaceutical",
+   "th": "โรห์โต ฟาร์มาซูติคอล",
+   "basis": "other page",
+   "source": "tractus.jp",
+   "url": "https://tractus.jp/tractus-ma-partners-advises-rohto-pharmaceutical-on-successful-closing-of-thann-oryza-acquisition/"
+  },
+  "BR-b46bcc668e54": {
+   "group": "CHANEL Group",
+   "th": "ชาแนล",
+   "basis": "other page",
+   "source": "chanel.cn",
+   "url": "https://www.chanel.cn/puls-img/1747642134221-chanelbasisofreportingv6pdf.pdf#page=3"
+  },
+  "BR-b97acac9d4d6": {
+   "group": "KOSÉ",
+   "th": "โคเซ่",
+   "basis": "official page",
+   "source": "KOSÉ",
+   "url": "https://koseholdings.co.jp/en/kose/news/2556/"
+  },
+  "BR-bf61abd9c8c9": {
+   "group": "L’Oréal Groupe",
+   "th": "ลอรีอัล",
+   "basis": "other page",
+   "source": "loreal.com",
+   "url": "https://www.loreal.com/en/press-release/group/loreal-completes-acquisition-of-aesop/"
+  },
+  "BR-c55637c63bba": {
+   "group": "L’Oréal Groupe",
+   "th": "ลอรีอัล",
+   "basis": "news",
+   "source": "The Thailanders",
+   "url": "https://thethailanders.com/bdms-wellness-clinic-%E0%B8%88%E0%B8%B1%E0%B8%9A%E0%B8%A1%E0%B8%B7%E0%B8%AD-lancome-%E0%B8%94%E0%B8%B1%E0%B8%99%E0%B9%81%E0%B8%99%E0%B8%A7%E0%B8%84%E0%B8%B4%E0%B8%94-timeless-beauty-timeless/"
+  },
+  "BR-d23740951697": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "other page",
+   "source": "hub.optiwise.io",
+   "url": "https://hub.optiwise.io/storage/13/annual-report/2025/crc-ar2025-en.pdf#page=52"
+  },
+  "PHB-094826b42cd5691a": {
+   "group": "AS Watson Group",
+   "th": "เอเอส วัตสัน กรุ๊ป",
+   "basis": "official page",
+   "source": "Watsons Thailand",
+   "url": "https://www.watsons.co.th/en/privacy-policy"
+  },
+  "PHB-538666734d03e796": {
+   "group": "Central Group",
+   "th": "กลุ่มเซ็นทรัล",
+   "basis": "annual report",
+   "source": "Central Retail One Report",
+   "url": "https://hub.optiwise.io/storage/13/annual-report/2025/crc-ar2025-th.pdf#page=71"
+  },
+  "PHB-b96442c37e0896c5": {
+   "group": "AEON",
+   "th": "อิออน",
+   "basis": "official page",
+   "source": "Tsuruha Holdings Financial Statements",
+   "url": "https://fs2.magicalir.net/tdnet/2026/3391/20260426510957.pdf#page=20"
+  }
+ }
+}
