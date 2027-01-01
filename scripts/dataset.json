@@ -147,7 +147,8 @@
   ],
   "host": [
    "host_place_point",
-   "publisher_host_marker_not_shopfront"
+   "publisher_host_marker_not_shopfront",
+   "host_venue_linked"
   ],
   "unverifiedRole": [
    "none"
